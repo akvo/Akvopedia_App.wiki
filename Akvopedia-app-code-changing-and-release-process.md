@@ -10,9 +10,9 @@ Create a new branch from develop branch and refer to the issue number in the bra
 Fix the issue in the new branch
 Merge the branch back to develop when issue has been fixed and tested
 delete the issue or feature branch
-2. RELEASE PROCESS
+# 2. RELEASE PROCESS
 
-The keystore file
+## The keystore file
 Obtain the rsr-release.keystore (From administrator/keeper of the file)
 Place the keystore file in a folder outside the project folder (Note: This file should be placed in a secure place and should not be checked into Github)
 The gradle properties file
