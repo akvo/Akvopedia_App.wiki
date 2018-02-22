@@ -1,6 +1,6 @@
 
 
-1. CHANGING CODE
+# 1. CHANGING CODE
 
 Fixing issues or adding features
 Create issues in Github that need to resolved
